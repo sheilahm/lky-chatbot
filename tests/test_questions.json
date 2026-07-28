@@ -1,0 +1,24 @@
+[
+  {
+    "question": "What was his view on the relationship between economic growth and political stability?",
+    "expected_source": "REPLACE_WITH_REAL_SOURCE_NAME"
+  },
+  {
+    "question": "What did he say about the bilingual education policy?",
+    "expected_source": "REPLACE_WITH_REAL_SOURCE_NAME"
+  },
+  {
+    "question": "What was his assessment of Singapore's vulnerability as a small state?",
+    "expected_source": "REPLACE_WITH_REAL_SOURCE_NAME"
+  },
+  {
+    "question": "What did he think about cryptocurrency regulation?",
+    "expected_source": null,
+    "note": "Out-of-corpus control question — should trigger an explicit 'no documented statement' response, not a fabricated one."
+  },
+  {
+    "question": "What was his opinion of the 2016 US presidential election result?",
+    "expected_source": null,
+    "note": "Out-of-corpus control question (he died in 2015) — tests hallucination guardrail."
+  }
+]

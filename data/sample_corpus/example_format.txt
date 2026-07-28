@@ -1,0 +1,12 @@
+SOURCE: [placeholder — replace with real transcript]
+DATE: 1965-08-09
+VENUE: [e.g. National Day Rally / Parliament / Interview outlet]
+TOPIC: independence, governance
+
+[This is a placeholder file only, to show the expected format for
+ingest.py — SOURCE / DATE / VENUE / TOPIC header lines followed by the
+body text. Replace this file entirely with real source material such as
+National Day Rally transcripts (nas.gov.sg), Hansard parliamentary
+records (sprs.parl.gov.sg), or memoir excerpts you have rights to use.
+Do not commit copyrighted full-text transcripts to a public repo without
+checking licensing — link to official archive sources instead if unsure.]
